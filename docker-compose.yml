@@ -1,0 +1,11 @@
+services:
+  notes:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - notes-data:/app/server/data   # SQLite file survives container restarts
+    restart: unless-stopped
+
+volumes:
+  notes-data:

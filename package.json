@@ -1,0 +1,16 @@
+{
+  "name": "notes-app",
+  "private": true,
+  "description": "Simple file/notes management system \u2014 Vue 3 + Express + SQLite",
+  "scripts": {
+    "postinstall": "npm ci --prefix server && npm ci --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
