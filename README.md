@@ -99,7 +99,6 @@ I deployed it on **Railway**:
 1. Push the project to GitHub.
 2. On Railway, go to New Project, Deploy from GitHub repo. It finds the Dockerfile by itself.
 3. Go to Settings, Networking, Generate Domain to get a link.
-4. (Optional) Add a volume at `/app/server/data`, so notes don't get wiped when it redeploys.
 
 The backend also serves the frontend, so the whole app is just one service and one link.
 
