@@ -2,7 +2,7 @@
 
 This is my pre-task submission: a simple notes app where you can create, view, edit and delete notes. Each note has a title and some content.
 
-**Live demo:** _(link here after deploying)_
+**Live demo:** notes-app-production-7d8d8059.up.railway.app
 
 ## What I used
 
